@@ -1,72 +1,57 @@
 
-let x = 0;
+let x;
 
 // //---------------------------------------------- q1
 
 function q1(){
-
-   
-let sv1 = document.querySelector('input[name="color3"]:checked')?.value
+let sv1 = document.querySelector('input[name="color"]:checked')?.value
 if(sv1 === 'Gray'){
     x =  1;
     }
-
+console.log(x);
 }
-
-//how do i make it so when the answer is wrong it wont give a point?
-
-// how do i make it so only one button can be clicked at a time?
 
 //---------------------------------------------- q2
 
 function q2(){
-let sv2 = document.querySelector('input[name="num3"]:checked')?.value
+let sv2 = document.querySelector('input[name="num"]:checked')?.value
 if(sv2 === '3'){
     x = x + 1;
     }
-}
-
-//how do i make it so when the answer is wrong it wont give a point?
-
-// how do i make it so only one button can be clicked at a time?
 
 //---------------------------------------------- q3
 
 function q3(){
-let sv3 = document.querySelector('input[name="agree"]:checked')?.value
+let sv3 = document.querySelector('input[name="TorF"]:checked')?.value
 if(sv3 === 'True'){
     x = x + 1;
     }
 }
 
-//how do i make it so when the answer is wrong it wont give a point?
-
-// how do i make it so only one button can be clicked at a time?
 // //---------------------------------------------- q4
 
 function q4(){
-let a4 = 67;
-if (a4 === 67){
+let a4 = document.querySelector(".a4")?.value;
+if (a4 === "67"){
     x = x + 1;
     }
 }
 
-//how do i make it so when the answer is wrong it wont give a point?
-
 // //---------------------------------------------- q5
 
 function q5(){
-let a5 = ".no";
+let a5 = document.querySelector(".a5")?.value;
 if (a5 === "no"){
     x = x + 1;
     } 
 }
 
-//how do i make it so when the answer is wrong it wont give a point?
-
 // //---------------------------------------------- q6
 
-// let q6 = document.querySelector("q6");
+function q6(){
+    let a6 = document.querySelector(".a6")?.value;
+    
+}
 
 
 // //---------------------------------------------- q7
@@ -86,7 +71,7 @@ fbtn.addEventListener("click", function () {
     q3();
     q4();
     q5();
-    // q6();
+    q6();
     // q7();
         fs.innerHTML = `You got a ${x}/7.`;
 });
