@@ -8,7 +8,6 @@ let sv1 = document.querySelector('input[name="color"]:checked')?.value
 if(sv1 === 'Gray'){
     x =  1;
     }
-console.log(x);
 }
 
 //---------------------------------------------- q2
@@ -18,7 +17,7 @@ let sv2 = document.querySelector('input[name="num"]:checked')?.value
 if(sv2 === '3'){
     x = x + 1;
     }
-
+}
 //---------------------------------------------- q3
 
 function q3(){
@@ -49,17 +48,24 @@ if (a5 === "no"){
 // //---------------------------------------------- q6
 
 function q6(){
-    let a6 = document.querySelector(".a6")?.value;
-    
-}
+    let a6 = document.querySelector(".a6").value.toLowerCase();
+    if (a6 === "#009600"){
+        x = x + 1;
+        }
+    }
 
 
 // //---------------------------------------------- q7
 
-// let q7 = document.querySelector("q7");
-// let a71 = document.querySelector(".a71").value;
-// let a72 = document.querySelector(".a72").value;
-// let a73 = document.querySelector(".a73").value;
+function q7(){
+    let a71 = document.querySelector(".a71").value;
+    let a72 = document.querySelector(".a72").value;
+    let a73 = document.querySelector(".a73").value;
+    if (a71 === "sandwich" && a72 === "chips" && a73 === "dr pepper"){
+        x = x + 1;
+    }
+}
+
 
 //---------------------------------------------- submit
 
@@ -72,7 +78,7 @@ fbtn.addEventListener("click", function () {
     q4();
     q5();
     q6();
-    // q7();
+    q7();
         fs.innerHTML = `You got a ${x}/7.`;
 });
 
