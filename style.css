@@ -1,180 +1,138 @@
-@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap');
-
 * {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  padding: 32px 16px 64px;
-  font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
-  background: radial-gradient(circle at top, #d4f5d8 0%, #e8f5e9 55%, #d9ede0 100%);
-  color: #1c2420;
+  padding: 28px 16px 64px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #008c15; /* Classic Subway green */
+  color: #ffffff;
   line-height: 1.5;
   text-align: center;
 }
 
-/* Container & Subway Header Image */
+/* Main Centered Column */
 body > * {
-  max-width: 680px;
+  max-width: 720px;
   margin-left: auto;
   margin-right: auto;
 }
 
+/* Hero Banner Image */
 img[src="subway.png"] {
   display: block;
   width: 100%;
-  max-height: 220px;
+  max-height: 250px;
   object-fit: cover;
   border-radius: 16px;
-  margin-bottom: 24px;
-  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.16);
+  margin-bottom: 28px;
+  border: 3px solid #f2b705;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
 }
 
-/* Question Prompts — Futuristic Arcade Display Font */
+/* Question Headings */
 p[class^="q"] {
-  margin-top: 32px;
-  margin-bottom: 14px;
-  font-family: 'Orbitron', sans-serif;
-  font-size: 1.08rem;
+  margin-top: 26px;
+  margin-bottom: 12px;
+  font-size: 1.15rem;
   font-weight: 800;
-  letter-spacing: 0.8px;
-  text-transform: uppercase;
-  color: #0b2413;
-  text-shadow: 0 2px 0 rgba(0, 200, 60, 0.18);
+  color: #f2b705; /* Subway yellow/gold for high contrast */
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
 }
 
-/* Radio Buttons & Labels */
+/* Radio Buttons & Labels Centered Under Each Question */
 input[type="radio"] {
-  accent-color: #00d118;
-  transform: scale(1.25);
-  margin-right: 6px;
+  accent-color: #f2b705;
+  transform: scale(1.2);
+  margin-right: 8px;
   margin-bottom: 10px;
   cursor: pointer;
   vertical-align: middle;
-  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
-}
-
-input[type="radio"]:hover {
-  transform: scale(1.45);
 }
 
 input[type="radio"] + label {
   display: inline-block;
-  cursor: pointer;
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 1.05rem;
-  font-weight: 700;
-  letter-spacing: 0.4px;
   margin-bottom: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
   vertical-align: middle;
-  transition: color 0.2s ease, transform 0.2s ease;
 }
 
 input[type="radio"]:checked + label {
-  color: #008c00;
-  transform: scale(1.08);
-  text-shadow: 0 0 10px rgba(0, 200, 40, 0.25);
+  color: #f2b705;
+  font-weight: 800;
 }
 
-/* Animations for Flashy Input Boxes & Button */
-@keyframes borderSpin {
-  0% {
-    background-position: 0% 50%, 0% 50%;
-  }
-  50% {
-    background-position: 100% 50%, 100% 50%;
-  }
-  100% {
-    background-position: 0% 50%, 0% 50%;
-  }
-}
-
-@keyframes neonPulse {
-  0%, 100% {
-    box-shadow:
-      0 10px 24px rgba(0, 180, 30, 0.35),
-      0 0 14px rgba(255, 208, 0, 0.45),
-      0 0 28px rgba(0, 255, 102, 0.2),
-      inset 0 1px 0 rgba(255, 255, 255, 0.25);
-  }
-  50% {
-    box-shadow:
-      0 12px 28px rgba(0, 220, 50, 0.5),
-      0 0 22px rgba(255, 208, 0, 0.7),
-      0 0 38px rgba(0, 229, 255, 0.35),
-      inset 0 1px 0 rgba(255, 255, 255, 0.35);
-  }
-}
-
-/* High-Impact Text Inputs (Q4–Q7) */
+/* Centered Text Inputs (Q4–Q7) */
 input:not([type="radio"]) {
   display: inline-block;
-  width: 270px;
+  width: 240px;
   max-width: 100%;
-  padding: 14px 18px;
-  margin: 8px 8px 14px;
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 1.05rem;
-  font-weight: 700;
-  letter-spacing: 0.9px;
+  padding: 11px 16px;
+  margin: 6px 6px 12px;
+  font-size: 0.98rem;
+  font-family: inherit;
   text-align: center;
-  color: #ffffff;
-  text-shadow: 0 0 8px rgba(0, 255, 102, 0.45);
-  border: 3px solid transparent;
-  border-radius: 16px;
-  background:
-    linear-gradient(160deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.02) 45%, #0b1d12 46%, #13301e 100%) padding-box,
-    linear-gradient(270deg, #00ff44, #ffd000, #00e5ff, #ff2a85, #00ff44) border-box;
-  background-size: 100% 100%, 350% 350%;
-  animation: borderSpin 4.5s linear infinite, neonPulse 2.6s ease-in-out infinite;
-  transition:
-    transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1),
-    letter-spacing 0.25s ease,
-    filter 0.25s ease;
+  color: #1e3d20;
+  background-color: #f4efe6; /* Subway dark-cream input interior */
+  border: 2px solid #f2b705;
+  border-radius: 999px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.16);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
 }
 
 input:not([type="radio"])::placeholder {
-  font-family: 'Orbitron', sans-serif;
-  font-size: 0.78rem
-
-  .finalbtn {
-  display: block;
-  width: 100%;
-  margin-top: 32px;
-  padding: 16px 22px;
-  font-size: 1.1rem;
-  font-weight: 800;
-  letter-spacing: 0.5px;
-  font-family: inherit;
-  color: #ffffff;
-  background: linear-gradient(135deg, #00c800, #006b00);
-  border: none;
-  border-radius: 14px;
-  cursor: pointer;
-  box-shadow: 0 8px 20px rgba(0, 150, 0, 0.35);
-  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease;
+  color: #5c6b5d;
 }
 
-  .finalbtn:hover {
-  transform: translateY(-3px) scale(1.02);
-  box-shadow: 0 12px 28px rgba(0, 184, 0, 0.48);
+input:not([type="radio"]):focus {
+  outline: none;
+  background-color: #ffffff;
+  border-color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(242, 183, 5, 0.45);
+}
+
+/* Primary Pill Submit Button */
+.finalbtn {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  margin: 30px auto 18px;
+  padding: 14px 28px;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  font-family: inherit;
+  color: #1e3d20;
+  background-color: #f2b705; /* Subway yellow button to pop against the green */
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.finalbtn:hover {
+  background-color: #ffd026;
+  transform: translateY(-2px);
 }
 
 .finalbtn:active {
-  transform: scale(0.97);
+  transform: translateY(0);
 }
 
-/* Score Output */
+/* Score Readout */
 .finalscore {
-  margin-top: 22px;
-  padding: 18px;
-  text-align: center;
-  font-size: 1.3rem;
+  margin-top: 16px;
+  padding: 16px 20px;
+  font-size: 1.2rem;
   font-weight: 800;
-  color: #005c00;
-  background-color: #ffffff;
-  border: 2.5px solid #00b800;
+  color: #1e3d20;
+  background-color: #f4efe6;
+  border: 2.5px solid #f2b705;
   border-radius: 14px;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
 }
